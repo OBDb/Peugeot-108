@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Peugeot_108"
+
+generations:
+  - name: "First Generation"
+    start_year: 2014
+    end_year: 2021
+    description: "City car built by Toyota Peugeot Citroën Automobile in Kolín alongside the Toyota Aygo and Citroën C1, with Toyota's 1.0 L 1KR-FE three-cylinder and PSA's 1.2 L PureTech."
