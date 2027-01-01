@@ -1,0 +1,20 @@
+command_id: 7B0.7B8.2105
+test_cases:
+- expected_values:
+    PEUGEOT_DECEL: 0.35647
+    PEUGEOT_DECEL_2: -0.07129
+  response: |-
+    7B810096105827F08EC
+    7B82115054000000000
+- expected_values:
+    PEUGEOT_DECEL: 0.64165
+    PEUGEOT_DECEL_2: -0.07129
+  response: |-
+    7B810096105847F0BB1
+    7B82128080000000000
+- expected_values:
+    PEUGEOT_DECEL: 1.49718
+    PEUGEOT_DECEL_2: -0.07129
+  response: |-
+    7B8100961058A7F08E1
+    7B8211E072000000000

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2105
+test_cases:
+- expected_values:
+    PEUGEOT_CAT_T_B1S1: 481.9
+  response: 7E80661051A0B1463
+- expected_values:
+    PEUGEOT_CAT_T_B1S1: 594.3
+  response: 7E80661051C1218C7
+- expected_values:
+    PEUGEOT_CAT_T_B1S1: 655
+  response: 7E80661051D9B1B26
+- expected_values:
+    PEUGEOT_CAT_T_B1S1: 691.6
+  response: 7E80661051DCE1C94
+- expected_values:
+    PEUGEOT_CAT_T_B1S1: 721.5
+  response: 7E80661051DF51DBF
+- expected_values:
+    PEUGEOT_CAT_T_B1S1: 459.1
+  response: 7E80661051E03137F
+- expected_values:
+    PEUGEOT_CAT_T_B1S1: 705.4
+  response: 7E80661051E471D1E
+- expected_values:
+    PEUGEOT_CAT_T_B1S1: 717
+  response: 7E80661051F001D92
+- expected_values:
+    PEUGEOT_CAT_T_B1S1: 732.7
+  response: 7E806610520511E2F

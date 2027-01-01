@@ -1,0 +1,10 @@
+command_id: 7E0.7E8.2154
+test_cases:
+- expected_values:
+    PEUGEOT_RPM_CYL_1: null
+    PEUGEOT_RPM_CYL_2: null
+    PEUGEOT_RPM_CYL_3: null
+    PEUGEOT_RPM_CYL_4: null
+  response: |-
+    7E8100A6154FFFFFFFF
+    7E821FFFFFFFF000000

@@ -1,0 +1,38 @@
+command_id: 7E0.7E8.213C
+test_cases:
+- expected_values:
+    PEUGEOT_INJ_DUR_CYL_1: 0.722
+    PEUGEOT_INJ_VOL_CYL_1: 0
+  response: 7E806613C000002D2
+- expected_values:
+    PEUGEOT_INJ_DUR_CYL_1: 3.011
+    PEUGEOT_INJ_VOL_CYL_1: 5.9874999999999998e-05
+  response: 7E806613C077C0BC3
+- expected_values:
+    PEUGEOT_INJ_DUR_CYL_1: 0.737
+    PEUGEOT_INJ_VOL_CYL_1: 9.240625e-05
+  response: 7E806613C0B8D02E1
+- expected_values:
+    PEUGEOT_INJ_DUR_CYL_1: 7.977
+    PEUGEOT_INJ_VOL_CYL_1: 0.00016
+  response: 7E806613C14961F29
+- expected_values:
+    PEUGEOT_INJ_DUR_CYL_1: 9.267
+    PEUGEOT_INJ_VOL_CYL_1: 0.00021
+  response: 7E806613C19A62433
+- expected_values:
+    PEUGEOT_INJ_DUR_CYL_1: 14.674
+    PEUGEOT_INJ_VOL_CYL_1: 0.00022
+  response: 7E806613C1B943952
+- expected_values:
+    PEUGEOT_INJ_DUR_CYL_1: 10.762
+    PEUGEOT_INJ_VOL_CYL_1: 0.00023
+  response: 7E806613C1D252A0A
+- expected_values:
+    PEUGEOT_INJ_DUR_CYL_1: 11.397
+    PEUGEOT_INJ_VOL_CYL_1: 0.00024
+  response: 7E806613C1E9F2C85
+- expected_values:
+    PEUGEOT_INJ_DUR_CYL_1: 11.812
+    PEUGEOT_INJ_VOL_CYL_1: 0.00026
+  response: 7E806613C206A2E24
