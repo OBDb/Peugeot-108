@@ -13,6 +13,12 @@ test_cases:
     PEUGEOT_YAW_RATE: 0
   response: 7B8076147040080801E
 - expected_values:
+    PEUGEOT_LAT_G: 0.08
+    PEUGEOT_LNG_G: 0
+    PEUGEOT_STEER_ANGLE: 4.5
+    PEUGEOT_YAW_RATE: 1
+  response: 7B8076147040081802D
+- expected_values:
     PEUGEOT_LAT_G: 0.2
     PEUGEOT_LNG_G: 0
     PEUGEOT_STEER_ANGLE: 15

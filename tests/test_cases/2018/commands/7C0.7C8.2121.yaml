@@ -1,6 +1,9 @@
 command_id: 7C0.7C8.2121
 test_cases:
 - expected_values:
+    PEUGEOT_VSS_7C0: 71
+  response: 7C803612147
+- expected_values:
     PEUGEOT_VSS_7C0: 79
   response: 7C80361214F
 - expected_values:

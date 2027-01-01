@@ -1,6 +1,12 @@
 command_id: 7B0.7B8.2103
 test_cases:
 - expected_values:
+    PEUGEOT_TIRE_FL_SPD: 74.24
+    PEUGEOT_TIRE_FR_SPD: 74.24
+    PEUGEOT_TIRE_RL_SPD: 72.96
+    PEUGEOT_TIRE_RR_SPD: 72.96
+  response: 7B80661033A3A3939
+- expected_values:
     PEUGEOT_TIRE_FL_SPD: 78.08
     PEUGEOT_TIRE_FR_SPD: 79.36
     PEUGEOT_TIRE_RL_SPD: 78.08

@@ -2,5 +2,9 @@ command_id: 7E0.7E8.2152
 test_cases:
 - expected_values:
     PEUGEOT_IDLE_SPARK_ADVN_CTRL_1: 7.75
+    PEUGEOT_IDLE_SPARK_ADVN_CTRL_2: 7.625
+  response: 7E80461527C7A
+- expected_values:
+    PEUGEOT_IDLE_SPARK_ADVN_CTRL_1: 7.75
     PEUGEOT_IDLE_SPARK_ADVN_CTRL_2: 12.75
   response: 7E80461527CCC

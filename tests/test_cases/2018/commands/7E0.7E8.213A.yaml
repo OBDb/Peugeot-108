@@ -6,6 +6,10 @@ test_cases:
   response: 7E806613A00000000
 - expected_values:
     PEUGEOT_PURGE_CUT_VSV_DUTY: 62.5
+    PEUGEOT_VALVEMATIC_TGT_ANG: 0
+  response: 7E806613A00002800
+- expected_values:
+    PEUGEOT_PURGE_CUT_VSV_DUTY: 62.5
     PEUGEOT_VALVEMATIC_TGT_ANG: 4.67773
   response: 7E806613A01DF2800
 - expected_values:
