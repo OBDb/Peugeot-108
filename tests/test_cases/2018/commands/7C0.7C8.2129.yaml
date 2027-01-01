@@ -4,5 +4,8 @@ test_cases:
     PEUGEOT_FLI_VOL: 0.5284
   response: 7C803612904
 - expected_values:
+    PEUGEOT_FLI_VOL: 0.7926
+  response: 7C803612906
+- expected_values:
     PEUGEOT_FLI_VOL: 1.4531
   response: 7C80361290B

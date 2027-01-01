@@ -4,6 +4,9 @@ test_cases:
     PEUGEOT_CAT_T_B1S1: 481.9
   response: 7E80661051A0B1463
 - expected_values:
+    PEUGEOT_CAT_T_B1S1: 558.7
+  response: 7E80661051B101763
+- expected_values:
     PEUGEOT_CAT_T_B1S1: 594.3
   response: 7E80661051C1218C7
 - expected_values:

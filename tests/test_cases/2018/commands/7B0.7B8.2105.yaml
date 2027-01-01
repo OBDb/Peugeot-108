@@ -8,6 +8,12 @@ test_cases:
     7B82115054000000000
 - expected_values:
     PEUGEOT_DECEL: 0.64165
+    PEUGEOT_DECEL_2: -0.21388
+  response: |-
+    7B810096105847E0848
+    7B82102FF6000000000
+- expected_values:
+    PEUGEOT_DECEL: 0.64165
     PEUGEOT_DECEL_2: -0.07129
   response: |-
     7B810096105847F0BB1

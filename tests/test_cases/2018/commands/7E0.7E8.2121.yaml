@@ -16,6 +16,9 @@ test_cases:
     PEUGEOT_CC_S: 68
   response: 7E80761210044FFC800
 - expected_values:
+    PEUGEOT_CC_S: 70
+  response: 7E80761210046FFC800
+- expected_values:
     PEUGEOT_CC_S: 71
   response: 7E80761210047FFC800
 - expected_values:

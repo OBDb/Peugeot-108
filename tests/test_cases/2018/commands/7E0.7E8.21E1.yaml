@@ -5,3 +5,8 @@ test_cases:
   response: |-
     7E8100A61E101019E59
     7E82120000DB1000000
+- expected_values:
+    PEUGEOT_CODES_INCLUDE: 1
+  response: |-
+    7E8100A61E101019E5A
+    7E82120000D2E000000
