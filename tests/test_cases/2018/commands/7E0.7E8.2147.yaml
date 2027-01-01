@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2147
+test_cases:
+- expected_values:
+    PEUGEOT_EGR_STEP_POSITION: 4
+  response: '7E80461470400'
+- expected_values:
+    PEUGEOT_EGR_STEP_POSITION: 15
+  response: 7E80461470F1B
+- expected_values:
+    PEUGEOT_EGR_STEP_POSITION: 24
+  response: '7E80461471831'
+- expected_values:
+    PEUGEOT_EGR_STEP_POSITION: 26
+  response: 7E80461471A36
+- expected_values:
+    PEUGEOT_EGR_STEP_POSITION: 36
+  response: 7E8046147244F

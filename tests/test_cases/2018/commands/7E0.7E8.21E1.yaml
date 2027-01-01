@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.21E1
+test_cases:
+- expected_values:
+    PEUGEOT_CODES_INCLUDE: 1
+  response: |-
+    7E8100A61E101019E59
+    7E82120000DB1000000

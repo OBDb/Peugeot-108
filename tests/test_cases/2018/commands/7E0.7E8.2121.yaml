@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2121
+test_cases:
+- expected_values:
+    PEUGEOT_CC_S: 51
+  response: 7E80761210033FFC800
+- expected_values:
+    PEUGEOT_CC_S: 54
+  response: 7E80761210036FFC800
+- expected_values:
+    PEUGEOT_CC_S: 62
+  response: 7E8076121003EFFC800
+- expected_values:
+    PEUGEOT_CC_S: 66
+  response: 7E80761210042FFC800
+- expected_values:
+    PEUGEOT_CC_S: 68
+  response: 7E80761210044FFC800
+- expected_values:
+    PEUGEOT_CC_S: 71
+  response: 7E80761210047FFC800
+- expected_values:
+    PEUGEOT_CC_S: 80
+  response: 7E80761210050FFC800
+- expected_values:
+    PEUGEOT_CC_S: 105
+  response: 7E80761210069FFC800

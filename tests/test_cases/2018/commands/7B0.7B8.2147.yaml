@@ -1,0 +1,20 @@
+command_id: 7B0.7B8.2147
+test_cases:
+- expected_values:
+    PEUGEOT_LAT_G: 0.04
+    PEUGEOT_LNG_G: 0
+    PEUGEOT_STEER_ANGLE: 0
+    PEUGEOT_YAW_RATE: 0
+  response: 7B80761470200808000
+- expected_values:
+    PEUGEOT_LAT_G: 0.08
+    PEUGEOT_LNG_G: 0
+    PEUGEOT_STEER_ANGLE: 3
+    PEUGEOT_YAW_RATE: 0
+  response: 7B8076147040080801E
+- expected_values:
+    PEUGEOT_LAT_G: 0.2
+    PEUGEOT_LNG_G: 0
+    PEUGEOT_STEER_ANGLE: 15
+    PEUGEOT_YAW_RATE: 5
+  response: 7B80761470A00858096

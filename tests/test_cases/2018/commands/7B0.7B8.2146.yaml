@@ -1,0 +1,16 @@
+command_id: 7B0.7B8.2146
+test_cases:
+- expected_values:
+    PEUGEOT_ZP_DEC: -0.04
+    PEUGEOT_ZP_DEC2: 0
+    PEUGEOT_ZP_YAW: 0
+  response: |-
+    7B810096146FE00807F
+    7B821E22F1F00000000
+- expected_values:
+    PEUGEOT_ZP_DEC: -0.02
+    PEUGEOT_ZP_DEC2: 0
+    PEUGEOT_ZP_YAW: 0
+  response: |-
+    7B810096146FF00807F
+    7B821E22F1F00000000

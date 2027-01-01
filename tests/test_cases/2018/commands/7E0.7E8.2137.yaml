@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.2137
+test_cases:
+- expected_values:
+    PEUGEOT_INITIAL_ECT: 3.10471
+    PEUGEOT_INITIAL_IAT: 3.125
+    PEUGEOT_KNOCK_CORRECT_LEARN: -1020
+  response: '7E80761374545008000'
